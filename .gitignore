@@ -1,0 +1,10 @@
+# Sanal ortam ve Python önbelleği
+venv/
+__pycache__/
+
+# Veritabanı ve kayıtlar (her bilgisayarda yeniden oluşturulur, kişisel veri içerebilir)
+db/
+audit.log
+
+# Mac
+.DS_Store

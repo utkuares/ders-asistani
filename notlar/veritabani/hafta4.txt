@@ -1,0 +1,7 @@
+Normalizasyon, veritabanında veri tekrarını azaltmak için tabloların düzenlenmesidir. Tekrar eden veriler güncelleme sırasında tutarsızlığa yol açar.
+
+Birinci normal form (1NF): Her hücrede tek bir değer bulunmalıdır.
+
+Birincil anahtar, bir tablodaki her satırı benzersiz şekilde tanımlayan sütundur.
+
+Sorularınız için: hoca@universite.edu.tr veya 0532 123 45 67. Lab şifre: Lab2026!

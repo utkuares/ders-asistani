@@ -1,0 +1,5 @@
+Hızlı sıralama (quicksort), böl ve yönet yaklaşımını kullanan bir sıralama algoritmasıdır. Ortalama zaman karmaşıklığı O(n log n) olur.
+
+Kabarcık sıralaması (bubble sort) yan yana duran elemanları karşılaştırarak ilerler. Anlaşılması kolaydır ama büyük verilerde yavaştır.
+
+Asistan iletişim: asistan.ali@universite.edu.tr
